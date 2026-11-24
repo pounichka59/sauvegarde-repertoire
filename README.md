@@ -1,7 +1,7 @@
 # Windows: sauvegarde simple et rapide du contenu d'un repertoire
-fichier .bat permettant à la fois de sauvegarder le contenu d'un repertoire (par exemple: Documents) et de mettre à jour une sauvegarde déjà présente, donc à executer à volonté regulièrement. Avec cette version si un fichier est supprimé, l'execution de ce .bat supprime aussi le fichier dans la sauvegarde, de sorte de disposer d'une copie fidèle du repertoire sauvegardé. 
+Ce fichier .bat permet à la fois de sauvegarder le contenu d'un repertoire (par exemple: Documents) et de mettre à jour une sauvegarde déjà présente, à executer régulièrement. Si un fichier a été supprimé dans votre répertoire à sauvegarder, l'execution de ce .bat supprimera ce fichier dans la sauvegarde, de sorte de disposer d'une copie fidèle du repertoire sauvegardé. 
 
-Créer un raccourcis de ce .bat et double cliquer pour sauvegarder directement, sans installation de logiciel uniquement un .bat exploitant une fonction inclue dans Windows: robocopy.
+Utlisation: Créer un raccourcis de ce .bat, à utiliser ensuite à volonté pour lancer directement la sauvegarde (les fichiers dejà présents dans la sauvegarde sont ignorés s'ils n'ont pas été modifiés depuis la dernière sauvegarde). Ne nécessite pas l'installation d'un logiciel ou d'un plugin, ce script exécuté en .bat exploite simplement une fonction déjà présente dans Windows: robocopy.
 
 --- 
 # Windows: quick and easy backup of a folder’s contents
